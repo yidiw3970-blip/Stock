@@ -9,3 +9,10 @@ data/raw/*
 !data/raw/.gitkeep
 data/processed/*
 !data/processed/.gitkeep
+
+# Generated Python build artifacts
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store

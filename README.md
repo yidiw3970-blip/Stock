@@ -1,4 +1,4 @@
-# stock-alpha-lab
+# Stock Alpha Lab — Quantitative Factor Research
 
 stock-alpha-lab is a local-first Python research platform for quantitative stock factor research.
 
@@ -8,7 +8,28 @@ Research only. Not financial advice. No auto-trading.
 
 ## Current Status
 
-Project scaffold initialized. No production research engine, data download workflow, stock-selection logic, or trading logic has been implemented.
+Research prototype under active development. Existing modules cover market universes, yfinance price ingestion, factor engineering, forward-return labels, IC and quantile analysis, walk-forward validation, Ridge regression and logistic outperform models, and a Streamlit UI scaffold. A production-grade backtesting engine, integrated stock ranking, or live trading system is not claimed. Tests exist but have not been rerun during this documentation update.
+
+## Research workflow
+
+```text
+Market universe + OHLCV
+        ↓
+Factor engineering + forward-return labels
+        ↓
+IC / quantile analysis
+        ↓
+Chronological model evaluation
+```
+
+| Component | Implementation |
+|---|---|
+| Data ingestion | [data_sources](src/stock_alpha_lab/data_sources/) · [update script](scripts/update_prices.py) |
+| Feature engineering | [factors](src/stock_alpha_lab/factors/) |
+| Statistical validation | [research](src/stock_alpha_lab/research/) |
+| Model prototypes | [models](src/stock_alpha_lab/models/) |
+| Tests | [tests](tests/) |
+| Research documentation | [documentation index](docs/README.md) |
 
 ## Project Positioning
 
@@ -146,7 +167,7 @@ The system should eventually output:
 
 It should not output trade instructions or personalized investment recommendations.
 
-## Planned Structure
+## Repository Structure (selected files)
 
 ```text
 stock-alpha-lab/
