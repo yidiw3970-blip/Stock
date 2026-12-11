@@ -10,6 +10,16 @@ Research only. Not financial advice. No auto-trading.
 
 Research prototype under active development. Existing modules cover market universes, yfinance price ingestion, factor engineering, forward-return labels, IC and quantile analysis, walk-forward validation, Ridge regression and logistic outperform models, and a Streamlit UI scaffold. A production-grade backtesting engine, integrated stock ranking, or live trading system is not claimed. Tests exist but have not been rerun during this documentation update.
 
+## Run a reproducible factor study
+
+```bash
+stock-alpha-lab study --prices data/raw/prices.csv --output runs/study-001
+```
+
+Run on an existing local CSV after installing the package. The new workflow validates inputs, computes price factors and forward labels, exports IC and quantile diagnostics (including HAC standard errors), records data coverage and writes a hashed experiment manifest. An optional predeclared Ridge holdout purges training labels that extend into the test period.
+
+See [factor study guide](docs/FACTOR_STUDY.md) for options, output files, assumptions and references. No independent market results or passing test status are claimed.
+
 ## Research workflow
 
 ```text
