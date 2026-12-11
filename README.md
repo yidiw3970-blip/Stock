@@ -96,7 +96,7 @@ ruff check .
 streamlit run src/stock_alpha_lab/ui/app.py
 ```
 
-The initial app only shows project status and research-only warnings.
+The app shows the local universe, price-factor previews and completed study results (IC time series, quantile returns, factor coverage and optional holdout RMSE). It reads local artifacts under runs/; no fabricated example results are displayed.
 
 ## Price Data Prototype
 
